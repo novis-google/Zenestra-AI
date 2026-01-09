@@ -1,0 +1,8 @@
+{
+  "name": "Zenestra Pro",
+  "description": "An advanced AI suite featuring Chat, Thinking Mode, Image Generation (1K/2K/4K), Image Editing, Analysis, Live Voice, and TTS. Powered by Gemini 3 Pro and 2.5 Flash.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
